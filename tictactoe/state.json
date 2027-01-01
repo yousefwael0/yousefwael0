@@ -1,0 +1,16 @@
+{
+  "board": [
+    [null, null, null],
+    [null, null, null],
+    [null, null, null]
+  ],
+  "human_symbol": "X",
+  "ai_symbol": "O",
+  "status": "playing",
+  "last_turn": "New game started. You move first as `X`.",
+  "stats": {
+    "ai_wins": 0,
+    "draws": 0,
+    "human_wins": 0
+  }
+}
