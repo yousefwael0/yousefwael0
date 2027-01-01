@@ -10,12 +10,12 @@
 
 ### Play Tic-Tac-Toe against my CS50 AI
 
-Your turn (`X`). Click an empty square, then click **Create** on the page that opens. My [CS50 minimax AI](https://github.com/yousefwael0/tictactoe) plays back in ~15 seconds, then refresh this page.
+Your turn (`O`). Click an empty square, then click **Create** on the page that opens. My [CS50 minimax AI](https://github.com/yousefwael0/tictactoe) plays back in ~15 seconds, then refresh this page.
 
 <table>
   <tr>
     <td align="center"><a href="https://github.com/yousefwael0/yousefwael0/issues/new?title=tictactoe%3Amove%3A0%2C0&body=Click+%22Create%22+below+to+play+row+1%2C+column+1.+The+AI+will+reply+in+~15+seconds.">&nbsp;⬜&nbsp;</a></td>
-    <td align="center"><a href="https://github.com/yousefwael0/yousefwael0/issues/new?title=tictactoe%3Amove%3A0%2C1&body=Click+%22Create%22+below+to+play+row+1%2C+column+2.+The+AI+will+reply+in+~15+seconds.">&nbsp;⬜&nbsp;</a></td>
+    <td align="center">&nbsp;❌&nbsp;</td>
     <td align="center"><a href="https://github.com/yousefwael0/yousefwael0/issues/new?title=tictactoe%3Amove%3A0%2C2&body=Click+%22Create%22+below+to+play+row+1%2C+column+3.+The+AI+will+reply+in+~15+seconds.">&nbsp;⬜&nbsp;</a></td>
   </tr>
   <tr>
@@ -30,7 +30,7 @@ Your turn (`X`). Click an empty square, then click **Create** on the page that o
   </tr>
 </table>
 
-**Last turn:** New game started. You move first as `X`.
+**Last turn:** @yousefwael0 started a new game as `O`. AI opened at (1, 2).
 
 **Scoreboard:** AI `0` | Draws `0` | Humans `0` *(good luck getting Humans above 0)*
 

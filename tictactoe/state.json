@@ -1,13 +1,25 @@
 {
   "board": [
-    [null, null, null],
-    [null, null, null],
-    [null, null, null]
+    [
+      null,
+      "X",
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
   ],
-  "human_symbol": "X",
-  "ai_symbol": "O",
+  "human_symbol": "O",
+  "ai_symbol": "X",
   "status": "playing",
-  "last_turn": "New game started. You move first as `X`.",
+  "last_turn": "@yousefwael0 started a new game as `O`. AI opened at (1, 2).",
   "stats": {
     "ai_wins": 0,
     "draws": 0,
