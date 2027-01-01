@@ -20,8 +20,8 @@ Your turn (`O`). Click an empty square, then click **Create** on the page that o
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/yousefwael0/yousefwael0/issues/new?title=tictactoe%3Amove%3A1%2C0&body=Click+%22Create%22+below+to+play+row+2%2C+column+1.+The+AI+will+reply+in+~15+seconds.">&nbsp;⬜&nbsp;</a></td>
-    <td align="center"><a href="https://github.com/yousefwael0/yousefwael0/issues/new?title=tictactoe%3Amove%3A1%2C1&body=Click+%22Create%22+below+to+play+row+2%2C+column+2.+The+AI+will+reply+in+~15+seconds.">&nbsp;⬜&nbsp;</a></td>
-    <td align="center"><a href="https://github.com/yousefwael0/yousefwael0/issues/new?title=tictactoe%3Amove%3A1%2C2&body=Click+%22Create%22+below+to+play+row+2%2C+column+3.+The+AI+will+reply+in+~15+seconds.">&nbsp;⬜&nbsp;</a></td>
+    <td align="center">&nbsp;⭕&nbsp;</td>
+    <td align="center">&nbsp;❌&nbsp;</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/yousefwael0/yousefwael0/issues/new?title=tictactoe%3Amove%3A2%2C0&body=Click+%22Create%22+below+to+play+row+3%2C+column+1.+The+AI+will+reply+in+~15+seconds.">&nbsp;⬜&nbsp;</a></td>
@@ -30,7 +30,7 @@ Your turn (`O`). Click an empty square, then click **Create** on the page that o
   </tr>
 </table>
 
-**Last turn:** @yousefwael0 started a new game as `O`. AI opened at (1, 2).
+**Last turn:** @yousefwael0 played (2, 2), AI replied at (2, 3).
 
 **Scoreboard:** AI `0` | Draws `0` | Humans `0` *(good luck getting Humans above 0)*
 
