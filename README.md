@@ -4,6 +4,8 @@
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/yousefwael0/yousefwael0/output/github-snake.svg" />
 </picture>
 
+<h3 align="center">Play Tic-Tac-Toe</h3>
+
 <p align="center">
   <a href="https://yousefwael0-tictactoe.yousefwael0-tictactoe.workers.dev/move?r=0&c=0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://yousefwael0-tictactoe.yousefwael0-tictactoe.workers.dev/cell?r=0&c=0&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://yousefwael0-tictactoe.yousefwael0-tictactoe.workers.dev/cell?r=0&c=0&theme=light" /><img src="https://yousefwael0-tictactoe.yousefwael0-tictactoe.workers.dev/cell?r=0&c=0&theme=dark" width="80" height="80" alt="row 1 col 1" /></picture></a>
   <a href="https://yousefwael0-tictactoe.yousefwael0-tictactoe.workers.dev/move?r=0&c=1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://yousefwael0-tictactoe.yousefwael0-tictactoe.workers.dev/cell?r=0&c=1&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://yousefwael0-tictactoe.yousefwael0-tictactoe.workers.dev/cell?r=0&c=1&theme=light" /><img src="https://yousefwael0-tictactoe.yousefwael0-tictactoe.workers.dev/cell?r=0&c=1&theme=dark" width="80" height="80" alt="row 1 col 2" /></picture></a>
